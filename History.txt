@@ -1,1 +1,15 @@
-"History: " 
+History: 
+git init
+echo Cmd_History.txt
+echo "History: " >> History.txt
+git add *
+git config --global -add safe.directory D:/GPOI/verifica
+git config --global --add safe.directory D:/GPOI/verifica
+git add *
+git commit -m "Verifica Lab GPOI"
+git branch -M main
+git remote add origin https://github.com/Nick8444/Verifica-GPOI.git
+git push -u origin main
+git branch -help
+git branch --create-reflog
+doskey /history
